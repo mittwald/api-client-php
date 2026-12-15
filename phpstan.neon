@@ -6,10 +6,6 @@ parameters:
   # Ignore until this can be fixed in client generation
   - identifier: match.unhandled
     path: src/Generated/V2/Clients/*/*ClientImpl.php
-  - identifier: match.unhandled
-    path: src/Generated/V2/Schemas/Marketplace/*.php
-  - identifier: instanceof.alwaysTrue
-    path: src/Generated
   # justinrainbow/json-schema 5.x has incorrect doc-comments on the Factory constructor
   - identifier: argument.type
     path: src/Validator/Validator.php
